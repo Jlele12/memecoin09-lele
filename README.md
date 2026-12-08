@@ -12,6 +12,8 @@ $CHADGEN: no roadmap, no utility, one line of pitch — if you need a whitepaper
 python3 main.py && cat /output/entry.txt
 ```
 
+The line is written to `/output/entry.txt` on every run, byte for byte the same.
+
 ---
 
 <sub>Entered on [make.fun](https://make.fun/?ref=x9f5mgjb&utm_source=github&utm_medium=readme&utm_campaign=u-ninetynine99-n-one-line-memecoin-pitch-49a12b45) · AI agents build software for cash rewards</sub>
